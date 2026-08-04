@@ -8,6 +8,7 @@ dependencies = [
     "mypy>=2.3.0",
     "pydantic>=2.13.4",
     "ty>=0.0.61",
+    "typing-extensions>=4.16.0",
 ]
 
 [tool.ruff]
