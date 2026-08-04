@@ -4,6 +4,7 @@ from typing import NotRequired, ReadOnly, Required, TypedDict
 
 # Using `TypedDict`` provides a more ergonomic experience than using
 # a default `dict`. An extension that provides stronger typing.
+# Similar to NamedTuple.
 
 # In a TypedDict, all keys are strings, and automatically generated
 # from the attributes in the class definition.
