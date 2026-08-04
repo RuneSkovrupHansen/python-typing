@@ -9,3 +9,12 @@ dependencies = [
     "pydantic>=2.13.4",
     "ty>=0.0.61",
 ]
+
+[tool.ruff]
+line-length = 88
+
+[tool.ruff.lint]
+extend-select = ["E501", "W505"]
+
+[tool.ruff.lint.pycodestyle]
+max-doc-length = 70
