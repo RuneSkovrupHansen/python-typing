@@ -1,6 +1,6 @@
-# python-typing
+# python
 
-Repository for experimenting with Python typing.
+Repository for experimenting with Python.
 
 ## Type Checkers
 
