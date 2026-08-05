@@ -197,7 +197,7 @@ wheels = [
 ]
 
 [[package]]
-name = "python-typing"
+name = "python"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [
